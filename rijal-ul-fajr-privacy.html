@@ -11,31 +11,32 @@
     h2 { margin-top: 1.75rem; font-size: 1.2rem; color: #111827; }
     .meta { color: #6b7280; font-size: 0.9rem; margin-bottom: 1.5rem; }
     .small { color: #6b7280; font-size: 0.85rem; }
+    code { background: #f3f4f6; padding: 0.1rem 0.35rem; border-radius: 4px; font-size: 0.9em; }
     a { color: #2563eb; }
   </style>
 </head>
 <body>
 <main>
   <h1>Privacy Policy — Rijal ul Fajr: Prayer &amp; Alarm</h1>
-  <p class="meta">Package: <code>com.rijalulfajr.prayer</code> &middot; Effective Date: December 2, 2026</p>
+  <p class="meta">Package: <code>com.rijalulfajr.prayer</code> &middot; Effective Date: December 3, 2026</p>
 
   <p><strong>Rijal ul Fajr: Prayer &amp; Alarm</strong> is an offline Islamic Fajr alarm and habit-tracking utility app. Your privacy is fundamental to our design.</p>
 
-  <h2>100% Offline Operation</h2>
-  <p>Rijal ul Fajr: Prayer &amp; Alarm works <strong>100% offline</strong>. The app does not require an internet connection and does not communicate with any external servers.</p>
-
-  <h2>No Data Collection or Sharing</h2>
+  <h2>100% Offline Operation &amp; Zero Data Collection</h2>
   <ul>
+    <li>The app works <strong>100% offline</strong> and does <strong>not</strong> request the <code>INTERNET</code> permission.</li>
     <li>We do <strong>not</strong> collect, store, transmit, or share any personal data or usage data on external servers.</li>
-    <li>The app contains <strong>no advertisements</strong>, <strong>no analytics SDKs</strong>, and <strong>no third-party tracking</strong>.</li>
-    <li>All alarm times, prayer calculation settings, and habit tracking records are stored strictly locally on your device.</li>
+    <li>The app contains <strong>zero advertisements</strong>, <strong>zero analytics SDKs</strong>, and <strong>zero third-party tracking</strong>.</li>
   </ul>
 
-  <h2>Device Permissions</h2>
-  <p>The app may request device permissions solely to deliver core alarm clock functionality (such as exact alarm scheduling, full-screen alarm alerts, notifications, and vibration). These permissions are used exclusively on your device and never to collect or transmit data.</p>
+  <h2>Android Permissions Disclosure</h2>
+  <ul>
+    <li><strong>Coarse Location (<code>ACCESS_COARSE_LOCATION</code>):</strong> Optional. Used strictly on-device offline to calculate accurate local prayer times. Your coordinates never leave the device and are never stored on or transmitted to any server.</li>
+    <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>), Exact Alarms (<code>USE_EXACT_ALARM</code> / <code>SCHEDULE_EXACT_ALARM</code>), Full-Screen Intent (<code>USE_FULL_SCREEN_INTENT</code>), Wake Lock (<code>WAKE_LOCK</code>), &amp; Boot Receiver (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> Used solely to trigger Fajr wake-up alarms, bundled Adhan audio, and prayer reminders on schedule, even when the app is closed or after device reboot.</li>
+  </ul>
 
-  <h2>Storage and Deletion</h2>
-  <p>Because all data is stored locally on your device, you can delete all app data at any time by clearing the app's storage in Android Settings or uninstalling the app.</p>
+  <h2>Local Storage Only</h2>
+  <p>All prayer logs, custom Azkar, local family profiles, alarm schedules, and settings stay <strong>100% on-device</strong>. You can delete all app data at any time by clearing the app's storage in Android Settings or uninstalling the app.</p>
 
   <h2>Children's Privacy</h2>
   <p>Rijal ul Fajr: Prayer &amp; Alarm is a general-audience utility app and does not knowingly collect any personal information from anyone, including children under 13.</p>
